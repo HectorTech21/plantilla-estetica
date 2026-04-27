@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Servicios de estética y belleza en Glow Beauty Studio. Uñas, tratamientos faciales, pestañas y más.">
+  <title>Servicios | Glow Beauty Studio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/servicios.css">
+</head>
+<body>
+
+  <!-- ==================== HEADER (mismo que index) ==================== -->
+  <header class="header" id="header">
+    <div class="header__container container">
+      <a href="index.html" class="header__logo">
+        <span class="header__logo-icon"><i class="fa-solid fa-spa"></i></span>
+        <span class="header__logo-text">Glow Beauty Studio</span>
+      </a>
+
+      <nav class="header__nav" id="headerNav">
+        <ul class="header__menu">
+          <li><a href="index.html" class="header__link">Inicio</a></li>
+          <li><a href="servicios.html" class="header__link active">Servicios</a></li>
+          <li><a href="quienes-somos.html" class="header__link">Quiénes somos</a></li>
+        </ul>
+        <a href="https://wa.me/34612345678?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Glow%20Beauty%20Studio" class="btn btn--gold header__cta" target="_blank" rel="noopener noreferrer">
+          Reservar Cita
+        </a>
+      </nav>
+
+      <button class="header__hamburger" id="hamburgerBtn" aria-label="Abrir menú" aria-expanded="false">
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menú móvil -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__header">
+      <a href="index.html" class="mobile-menu__logo">
+        <i class="fa-solid fa-spa"></i> Glow Beauty Studio
+      </a>
+      <button class="mobile-menu__close" id="mobileMenuClose" aria-label="Cerrar menú">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <nav class="mobile-menu__nav">
+      <ul>
+        <li><a href="index.html" class="mobile-menu__link">Inicio</a></li>
+        <li><a href="servicios.html" class="mobile-menu__link">Servicios</a></li>
+        <li><a href="quienes-somos.html" class="mobile-menu__link">Quiénes somos</a></li>
+      </ul>
+    </nav>
+    <a href="https://wa.me/34612345678?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Glow%20Beauty%20Studio"
+       class="btn btn--gold mobile-menu__cta"
+       target="_blank"
+       rel="noopener noreferrer">
+      Reservar YA
+    </a>
+    <div class="mobile-menu__info">
+      <p><i class="fa-solid fa-envelope"></i> info@glowbeautystudio.com</p>
+      <p><i class="fa-solid fa-phone"></i> +34 612 345 678</p>
+      <p><i class="fa-solid fa-location-dot"></i> C. Serrano, 45, Madrid</p>
+    </div>
+  </div>
+  <div class="mobile-menu__overlay" id="mobileMenuOverlay"></div>
+
+  <!-- ==================== CONTENIDO PRINCIPAL ==================== -->
+  <main>
+
+    <!-- Hero interno -->
+    <section class="page-hero page-hero--servicios">
+      <div class="page-hero__container container reveal">
+        <h1 class="page-hero__title">Nuestros servicios</h1>
+        <p class="page-hero__subtitle">Descubre todos nuestros tratamientos profesionales de estética, uñas y belleza. Calidad, higiene y resultados excepcionales en cada servicio.</p>
+      </div>
+      <div class="page-hero__decoration"></div>
+    </section>
+
+    <!-- Categorías de servicios -->
+    <section class="services-section" id="servicesSection">
+      <div class="services-section__container container">
+
+        <!-- Categoría: Uñas -->
+        <div class="service-category reveal">
+          <div class="service-category__header">
+            <span class="service-category__icon"><i class="fa-solid fa-hand-sparkles"></i></span>
+            <h2 class="service-category__title">Uñas</h2>
+          </div>
+          <div class="service-category__grid">
+            <div class="service-item reveal">
+              <div class="service-item__info">
+                <h3 class="service-item__name">Manicura Clásica</h3>
+                <p class="service-item__description">Limpieza, limado, cuidado de cutículas y esmaltado clásico con acabado brillante.</p>
+                <span class="service-item__price">25 €</span>
+              </div>
+              <button class="btn btn--gold btn--sm service-item__btn" data-service="Manicura Clásica">
+                Reservar
+              </button>
+            </div>
+
+            <div class="service-item reveal">
+              <div class="service-item__info">
+                <h3 class="service-item__name">Uñas Acrílicas</h3>
+                <p class="service-item__description">Esculpido profesional con acrílico de alta calidad. Diseño personalizado y decoración incluida.</p>
+                <span class="service-item__price">45 €</span>
+              </div>
+              <button class="btn btn--gold btn--sm service-item__btn" data-service="Uñas Acrílicas">
+                Reservar
+              </button>
+            </div>
+
+            <div class="service-item reveal">
+              <div class="service-item__info">
+                <h3 class="service-item__name">Esmaltado Semipermanente</h3>
+                <p class="service-item__description">Esmaltado de larga duración con acabado gel. Hasta 3 semanas de brillo perfecto sin desconchones.</p>
+                <span class="service-item__price">30 €</span>
+              </div>
+              <button class="btn btn--gold btn--sm service-item__btn" data-service="Esmaltado Semipermanente">
+                Reservar
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Categoría: Rostro -->
+        <div class="service-category reveal">
+          <div class="service-category__header">
+            <span class="service-category__icon"><i class="fa-solid fa-face-smile-beam"></i></span>
+            <h2 class="service-category__title">Rostro</h2>
+          </div>
+          <div class="service-category__grid">
+            <div class="service-item reveal">
+              <div class="service-item__info">
+                <h3 class="service-item__name">Limpieza Facial</h3>
+                <p class="service-item__description">Limpieza profunda con vapor, exfoliación y extracción de impurezas. Tu piel respirará como nunca.</p>
+                <span class="service-item__price">40 €</span>
+              </div>
+              <button class="btn btn--gold btn--sm service-item__btn" data-service="Limpieza Facial">
+                Reservar
+              </button>
+            </div>
+
+            <div class="service-item reveal">
+              <div class="service-item__info">
+                <h3 class="service-item__name">Tratamiento Hidratante</h3>
+                <p class="service-item__description">Hidratación intensiva con ácido hialurónico y vitaminas. Ideal para pieles secas o deshidratadas.</p>
+                <span class="service-item__price">55 €</span>
+              </div>
+              <button class="btn btn--gold btn--sm service-item__btn" data-service="Tratamiento Hidratante">
+                Reservar
+              </button>
+            </div>
+
+            <div class="service-item reveal">
+              <div class="service-item__info">
+                <h3 class="service-item__name">Diseño de Cejas</h3>
+                <p class="service-item__description">Diseño personalizado con depilación, laminado y tintado. Consigue la forma perfecta para tu rostro.</p>
+                <span class="service-item__price">20 €</span>
+              </div>
+              <button class="btn btn--gold btn--sm service-item__btn" data-service="Diseño de Cejas">
+                Reservar
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Categoría: Pestañas -->
+        <div class="service-category reveal">
+          <div class="service-category__header">
+            <span class="service-category__icon"><i class="fa-solid fa-feather"></i></span>
+            <h2 class="service-category__title">Pestañas</h2>
+          </div>
+          <div class="service-category__grid">
+            <div class="service-item reveal">
+              <div class="service-item__info">
+                <h3 class="service-item__name">Lifting de Pestañas</h3>
+                <p class="service-item__description">Rizado natural de larga duración que realza tu mirada. Efecto de pestañas más largas y curvadas.</p>
+                <span class="service-item__price">35 €</span>
+              </div>
+              <button class="btn btn--gold btn--sm service-item__btn" data-service="Lifting de Pestañas">
+                Reservar
+              </button>
+            </div>
+
+            <div class="service-item reveal">
+              <div class="service-item__info">
+                <h3 class="service-item__name">Extensiones de Pestañas</h3>
+                <p class="service-item__description">Extensiones pelo a pelo para un efecto de mayor densidad y longitud. Resultado natural o glamuroso.</p>
+                <span class="service-item__price">60 €</span>
+              </div>
+              <button class="btn btn--gold btn--sm service-item__btn" data-service="Extensiones de Pestañas">
+                Reservar
+              </button>
+            </div>
+
+            <div class="service-item reveal">
+              <div class="service-item__info">
+                <h3 class="service-item__name">Tinte de Pestañas</h3>
+                <p class="service-item__description">Coloración profesional para pestañas más definidas y oscuras. Olvídate del rímel durante semanas.</p>
+                <span class="service-item__price">18 €</span>
+              </div>
+              <button class="btn btn--gold btn--sm service-item__btn" data-service="Tinte de Pestañas">
+                Reservar
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Sección de proceso -->
+    <section class="process" id="process">
+      <div class="process__container container">
+        <div class="section-header reveal">
+          <span class="section-header__tag">Así funciona</span>
+          <h2 class="section-header__title">Tu cita en 3 pasos</h2>
+          <p class="section-header__description">Queremos que tu experiencia sea sencilla y sin complicaciones desde el primer momento.</p>
+        </div>
+
+        <div class="process__steps">
+          <div class="process__step reveal">
+            <div class="process__step-number">01</div>
+            <div class="process__step-icon"><i class="fa-solid fa-list-check"></i></div>
+            <h3 class="process__step-title">Elige tu servicio</h3>
+            <p class="process__step-text">Explora nuestra carta de servicios y elige el tratamiento que más se adapte a lo que necesitas.</p>
+          </div>
+
+          <div class="process__connector reveal"></div>
+
+          <div class="process__step reveal">
+            <div class="process__step-number">02</div>
+            <div class="process__step-icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <h3 class="process__step-title">Reserva por WhatsApp</h3>
+            <p class="process__step-text">Contáctanos por WhatsApp y te confirmaremos tu cita en menos de 24 horas. ¡Rápido y fácil!</p>
+          </div>
+
+          <div class="process__connector reveal"></div>
+
+          <div class="process__step reveal">
+            <div class="process__step-number">03</div>
+            <div class="process__step-icon"><i class="fa-solid fa-spa"></i></div>
+            <h3 class="process__step-title">Disfruta tu tratamiento</h3>
+            <p class="process__step-text">Ven a nuestro centro, relájate y déjanos mimarte con los mejores tratamientos de estética.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA final -->
+    <section class="cta-final cta-final--servicios">
+      <div class="cta-final__container container reveal">
+        <div class="cta-final__content">
+          <h2 class="cta-final__title">¿Lista para tu transformación?</h2>
+          <p class="cta-final__text">Reserva ahora tu cita y descubre por qué somos el centro de estética de confianza para cientos de clientas.</p>
+          <a href="https://wa.me/34612345678?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Glow%20Beauty%20Studio" class="btn btn--gold btn--lg cta-final__btn" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-whatsapp"></i> Reservar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="footer__container container">
+      <div class="footer__grid">
+        <div class="footer__col footer__col--brand">
+          <h3 class="footer__logo">
+            <i class="fa-solid fa-spa"></i> Glow Beauty Studio
+          </h3>
+          <p class="footer__description">
+            Centro de estética y belleza premium donde combinamos técnicas profesionales, productos de alta calidad y un ambiente acogedor para realzar tu belleza natural.
+          </p>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__heading">Enlaces rápidos</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="quienes-somos.html">Quiénes somos</a></li>
+            <li><a href="https://wa.me/34612345678?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Glow%20Beauty%20Studio" target="_blank" rel="noopener noreferrer">Reservar cita</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__heading">Contacto</h4>
+          <ul class="footer__contact">
+            <li><i class="fa-solid fa-phone"></i> <a href="tel:+34612345678">+34 612 345 678</a></li>
+            <li><i class="fa-solid fa-envelope"></i> <a href="mailto:info@glowbeautystudio.com">info@glowbeautystudio.com</a></li>
+            <li><i class="fa-solid fa-clock"></i> Lun - Sáb: 10:00 - 20:00</li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__heading">Ubicación</h4>
+          <div class="footer__map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.4927492123456!2d-3.6869226846038!3d40.42691497936425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd42289a4a8652c9%3A0x98278b95a9f95f52!2sCalle%20de%20Serrano%2C%2045%2C%20Salamanca%2C%2028001%20Madrid!5e0!3m2!1ses!2ses!4v1700000000000"
+              width="100%"
+              height="160"
+              style="border:0; border-radius: 8px;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Ubicación de Glow Beauty Studio"
+            ></iframe>
+          </div>
+          <div class="footer__social">
+            <a href="https://wa.me/34612345678" class="footer__social-link footer__social-link--whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="https://instagram.com" class="footer__social-link footer__social-link--instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://facebook.com" class="footer__social-link footer__social-link--facebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="currentYear"></span> Glow Beauty Studio. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/servicios.js"></script>
+</body>
+</html>

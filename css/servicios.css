@@ -1,0 +1,208 @@
+/* ==========================================================================
+   SERVICIOS.CSS - Estilos exclusivos de la página de servicios
+   ========================================================================== */
+
+/* ===== HERO INTERNO ===== */
+.page-hero--servicios {
+  background: linear-gradient(180deg, #F7EFEA 0%, var(--color-beige-light) 50%, var(--color-bg) 100%);
+}
+
+/* ===== SECCIÓN DE SERVICIOS ===== */
+.services-section {
+  padding: var(--spacing-4xl) 0;
+  background: var(--color-bg);
+}
+
+.service-category {
+  margin-bottom: var(--spacing-3xl);
+}
+
+.service-category:last-child {
+  margin-bottom: 0;
+}
+
+.service-category__header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-xl);
+  padding-bottom: var(--spacing-md);
+  border-bottom: 2px solid var(--color-border);
+}
+
+.service-category__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  background: linear-gradient(135deg, var(--color-rose-light) 0%, var(--color-beige) 100%);
+  border-radius: var(--radius-md);
+  font-size: 1.3rem;
+  color: var(--color-rose-dark);
+  flex-shrink: 0;
+}
+
+.service-category__title {
+  font-size: var(--fs-2xl);
+  color: var(--color-text);
+}
+
+.service-category__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+}
+
+/* Tarjeta de servicio individual */
+.service-item {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xl);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all var(--transition-base);
+}
+
+.service-item:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+  border-color: transparent;
+}
+
+.service-item__info {
+  margin-bottom: var(--spacing-lg);
+}
+
+.service-item__name {
+  font-size: var(--fs-lg);
+  margin-bottom: var(--spacing-xs);
+  color: var(--color-text);
+}
+
+.service-item__description {
+  font-size: var(--fs-sm);
+  color: var(--color-text-light);
+  line-height: 1.6;
+  margin-bottom: var(--spacing-sm);
+}
+
+.service-item__price {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  color: var(--color-gold-dark);
+}
+
+.service-item__btn {
+  align-self: flex-start;
+}
+
+/* ===== SECCIÓN DE PROCESO ===== */
+.process {
+  padding: var(--spacing-4xl) 0;
+  background: var(--color-white);
+}
+
+.process__steps {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: var(--spacing-md);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.process__step {
+  flex: 1;
+  text-align: center;
+  position: relative;
+}
+
+.process__step-number {
+  font-family: var(--font-heading);
+  font-size: var(--fs-3xl);
+  font-weight: 700;
+  color: rgba(201, 169, 110, 0.18);
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 0;
+  line-height: 1;
+}
+
+.process__step-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  margin: 0 auto var(--spacing-lg);
+  background: linear-gradient(135deg, var(--color-gold-light) 0%, var(--color-gold) 100%);
+  border-radius: 50%;
+  font-size: 1.5rem;
+  color: var(--color-white);
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 6px 24px rgba(201, 169, 110, 0.3);
+}
+
+.process__step-title {
+  font-size: var(--fs-md);
+  margin-bottom: var(--spacing-xs);
+}
+
+.process__step-text {
+  font-size: var(--fs-sm);
+  color: var(--color-text-light);
+  line-height: 1.6;
+}
+
+.process__connector {
+  width: 60px;
+  height: 2px;
+  background: var(--color-border);
+  margin-top: 36px;
+  flex-shrink: 0;
+}
+
+/* ===== CTA FINAL SERVICIOS ===== */
+.cta-final--servicios {
+  background: linear-gradient(135deg, var(--color-rose-light) 0%, var(--color-beige-light) 100%);
+}
+
+/* ===== RESPONSIVE SERVICIOS ===== */
+@media (max-width: 1024px) {
+  .service-category__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .service-category__grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .process__steps {
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-xl);
+  }
+
+  .process__connector {
+    width: 2px;
+    height: 40px;
+    margin-top: 0;
+  }
+
+  .process__step {
+    max-width: 320px;
+  }
+}

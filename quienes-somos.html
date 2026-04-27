@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conoce a Glow Beauty Studio. Nuestra historia, equipo y valores. Centro de estética premium en Madrid.">
+  <title>Quiénes Somos | Glow Beauty Studio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/quienes-somos.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header__container container">
+      <a href="index.html" class="header__logo">
+        <span class="header__logo-icon"><i class="fa-solid fa-spa"></i></span>
+        <span class="header__logo-text">Glow Beauty Studio</span>
+      </a>
+
+      <nav class="header__nav" id="headerNav">
+        <ul class="header__menu">
+          <li><a href="index.html" class="header__link">Inicio</a></li>
+          <li><a href="servicios.html" class="header__link">Servicios</a></li>
+          <li><a href="quienes-somos.html" class="header__link active">Quiénes somos</a></li>
+        </ul>
+        <a href="https://wa.me/34612345678?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Glow%20Beauty%20Studio" class="btn btn--gold header__cta" target="_blank" rel="noopener noreferrer">
+          Reservar Cita
+        </a>
+      </nav>
+
+      <button class="header__hamburger" id="hamburgerBtn" aria-label="Abrir menú" aria-expanded="false">
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menú móvil -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__header">
+      <a href="index.html" class="mobile-menu__logo">
+        <i class="fa-solid fa-spa"></i> Glow Beauty Studio
+      </a>
+      <button class="mobile-menu__close" id="mobileMenuClose" aria-label="Cerrar menú">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <nav class="mobile-menu__nav">
+      <ul>
+        <li><a href="index.html" class="mobile-menu__link">Inicio</a></li>
+        <li><a href="servicios.html" class="mobile-menu__link">Servicios</a></li>
+        <li><a href="quienes-somos.html" class="mobile-menu__link">Quiénes somos</a></li>
+      </ul>
+    </nav>
+    <a href="https://wa.me/34612345678?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Glow%20Beauty%20Studio"
+       class="btn btn--gold mobile-menu__cta"
+       target="_blank"
+       rel="noopener noreferrer">
+      Reservar YA
+    </a>
+    <div class="mobile-menu__info">
+      <p><i class="fa-solid fa-envelope"></i> info@glowbeautystudio.com</p>
+      <p><i class="fa-solid fa-phone"></i> +34 612 345 678</p>
+      <p><i class="fa-solid fa-location-dot"></i> C. Serrano, 45, Madrid</p>
+    </div>
+  </div>
+  <div class="mobile-menu__overlay" id="mobileMenuOverlay"></div>
+
+  <!-- Contenido principal -->
+  <main>
+
+    <!-- Hero interno -->
+    <section class="page-hero page-hero--about">
+      <div class="page-hero__container container reveal">
+        <h1 class="page-hero__title">Quiénes somos</h1>
+        <p class="page-hero__subtitle">Conoce la historia, el equipo y los valores que hacen de Glow Beauty Studio un lugar especial dedicado a tu bienestar y belleza.</p>
+      </div>
+      <div class="page-hero__decoration"></div>
+    </section>
+
+    <!-- Historia del centro -->
+    <section class="about-story" id="aboutStory">
+      <div class="about-story__container container">
+        <div class="about-story__grid">
+          <div class="about-story__image reveal">
+            <img
+              src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=550&h=400&fit=crop&crop=center"
+              alt="Interior de Glow Beauty Studio"
+              loading="lazy"
+              width="550"
+              height="400"
+            >
+          </div>
+          <div class="about-story__content reveal">
+            <span class="about-story__tag">Nuestra historia</span>
+            <h2 class="about-story__title">Pasión por la belleza desde 2018</h2>
+            <p class="about-story__text">
+              Glow Beauty Studio nació con una misión clara: crear un espacio donde cada mujer pueda sentirse especial, mimada y radiante. Fundado en 2018 por un equipo de profesionales apasionadas por la estética, nuestro centro combina técnicas innovadoras con un trato cercano y personalizado.
+            </p>
+            <p class="about-story__text">
+              Creemos que la belleza no es un estándar, sino una experiencia personal. Por eso, cada tratamiento está diseñado para realzar tu belleza natural, respetando tu esencia y cuidando cada detalle. Desde entonces, más de 700 clientas han confiado en nosotras para sus cuidados de estética.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Equipo -->
+    <section class="team" id="team">
+      <div class="team__container container">
+        <div class="section-header reveal">
+          <span class="section-header__tag">Nuestro equipo</span>
+          <h2 class="section-header__title">Conoce a nuestras profesionales</h2>
+          <p class="section-header__description">Un equipo de expertas apasionadas por la estética, en constante formación para ofrecerte lo mejor.</p>
+        </div>
+
+        <div class="team__grid">
+          <!-- Profesional 1 -->
+          <div class="team-card reveal">
+            <div class="team-card__image">
+              <img
+                src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=350&h=400&fit=crop&crop=center"
+                alt="María González - Especialista en uñas"
+                loading="lazy"
+                width="350"
+                height="400"
+              >
+            </div>
+            <div class="team-card__info">
+              <h3 class="team-card__name">María González</h3>
+              <span class="team-card__role">Especialista en Uñas</span>
+              <p class="team-card__bio">Con más de 8 años de experiencia en nail art y técnicas acrílicas, María transforma cada uña en una obra de arte.</p>
+            </div>
+          </div>
+
+          <!-- Profesional 2 -->
+          <div class="team-card reveal">
+            <div class="team-card__image">
+              <img
+                src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=350&h=400&fit=crop&crop=center"
+                alt="Laura Martínez - Esteticista facial"
+                loading="lazy"
+                width="350"
+                height="400"
+              >
+            </div>
+            <div class="team-card__info">
+              <h3 class="team-card__name">Laura Martínez</h3>
+              <span class="team-card__role">Esteticista Facial</span>
+              <p class="team-card__bio">Experta en tratamientos faciales avanzados y diseño de cejas. Laura cuida cada rostro como si fuera el suyo propio.</p>
+            </div>
+          </div>
+
+          <!-- Profesional 3 -->
+          <div class="team-card reveal">
+            <div class="team-card__image">
+              <img
+                src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=350&h=400&fit=crop&crop=center"
+                alt="Carmen Ruiz - Especialista en pestañas"
+                loading="lazy"
+                width="350"
+                height="400"
+              >
+            </div>
+            <div class="team-card__info">
+              <h3 class="team-card__name">Carmen Ruiz</h3>
+              <span class="team-card__role">Especialista en Pestañas</span>
+              <p class="team-card__bio">Certificada en las últimas técnicas de lifting y extensiones, Carmen realza tu mirada con resultados naturales e impecables.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Valores -->
+    <section class="values" id="values">
+      <div class="values__container container">
+        <div class="section-header reveal">
+          <span class="section-header__tag">Nuestros valores</span>
+          <h2 class="section-header__title">Lo que nos hace diferentes</h2>
+          <p class="section-header__description">Estos son los pilares que guían cada uno de nuestros tratamientos y la experiencia de nuestras clientas.</p>
+        </div>
+
+        <div class="values__grid">
+          <div class="value-card reveal">
+            <div class="value-card__icon">
+              <i class="fa-solid fa-certificate"></i>
+            </div>
+            <h3 class="value-card__title">Profesionalidad</h3>
+            <p class="value-card__text">Nuestro equipo está altamente cualificado y en continua formación para ofrecerte las técnicas más innovadoras y seguras del sector.</p>
+          </div>
+
+          <div class="value-card reveal">
+            <div class="value-card__icon">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+            <h3 class="value-card__title">Cuidado Personalizado</h3>
+            <p class="value-card__text">Cada clienta es única. Analizamos tu tipo de piel, tus necesidades y preferencias para ofrecerte un tratamiento a medida.</p>
+          </div>
+
+          <div class="value-card reveal">
+            <div class="value-card__icon">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3 class="value-card__title">Higiene y Calidad</h3>
+            <p class="value-card__text">Utilizamos productos de primeras marcas y seguimos estrictos protocolos de higiene y esterilización en todos nuestros servicios.</p>
+          </div>
+
+          <div class="value-card reveal">
+            <div class="value-card__icon">
+              <i class="fa-solid fa-crown"></i>
+            </div>
+            <h3 class="value-card__title">Experiencia Premium</h3>
+            <p class="value-card__text">Cada visita a Glow Beauty Studio es una experiencia sensorial completa, desde el ambiente hasta la atención personalizada.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA final -->
+    <section class="cta-final cta-final--about">
+      <div class="cta-final__container container reveal">
+        <div class="cta-final__content">
+          <h2 class="cta-final__title">Queremos ayudarte a sentirte mejor contigo misma</h2>
+          <p class="cta-final__text">Déjanos ser parte de tu viaje de bienestar y belleza. Reserva tu cita y descubre la experiencia Glow.</p>
+          <a href="https://wa.me/34612345678?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Glow%20Beauty%20Studio" class="btn btn--gold btn--lg cta-final__btn" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-whatsapp"></i> Reservar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="footer__container container">
+      <div class="footer__grid">
+        <div class="footer__col footer__col--brand">
+          <h3 class="footer__logo">
+            <i class="fa-solid fa-spa"></i> Glow Beauty Studio
+          </h3>
+          <p class="footer__description">
+            Centro de estética y belleza premium donde combinamos técnicas profesionales, productos de alta calidad y un ambiente acogedor para realzar tu belleza natural.
+          </p>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__heading">Enlaces rápidos</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="quienes-somos.html">Quiénes somos</a></li>
+            <li><a href="https://wa.me/34612345678?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Glow%20Beauty%20Studio" target="_blank" rel="noopener noreferrer">Reservar cita</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__heading">Contacto</h4>
+          <ul class="footer__contact">
+            <li><i class="fa-solid fa-phone"></i> <a href="tel:+34612345678">+34 612 345 678</a></li>
+            <li><i class="fa-solid fa-envelope"></i> <a href="mailto:info@glowbeautystudio.com">info@glowbeautystudio.com</a></li>
+            <li><i class="fa-solid fa-clock"></i> Lun - Sáb: 10:00 - 20:00</li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__heading">Ubicación</h4>
+          <div class="footer__map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.4927492123456!2d-3.6869226846038!3d40.42691497936425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd42289a4a8652c9%3A0x98278b95a9f95f52!2sCalle%20de%20Serrano%2C%2045%2C%20Salamanca%2C%2028001%20Madrid!5e0!3m2!1ses!2ses!4v1700000000000"
+              width="100%"
+              height="160"
+              style="border:0; border-radius: 8px;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Ubicación de Glow Beauty Studio"
+            ></iframe>
+          </div>
+          <div class="footer__social">
+            <a href="https://wa.me/34612345678" class="footer__social-link footer__social-link--whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="https://instagram.com" class="footer__social-link footer__social-link--instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://facebook.com" class="footer__social-link footer__social-link--facebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="currentYear"></span> Glow Beauty Studio. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/quienes-somos.js"></script>
+</body>
+</html>

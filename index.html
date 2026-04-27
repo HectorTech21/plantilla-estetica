@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Glow Beauty Studio - Centro de estética, uñas y belleza. Realza tu belleza natural con tratamientos profesionales.">
+  <title>Glow Beauty Studio | Centro de Estética &amp; Belleza</title>
+
+  <!-- Google Fonts: Playfair Display para títulos, Lato para texto -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome CDN para iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Hojas de estilo -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="header" id="header">
+    <div class="header__container container">
+      <a href="index.html" class="header__logo">
+        <span class="header__logo-icon"><i class="fa-solid fa-spa"></i></span>
+        <span class="header__logo-text">Glow Beauty Studio</span>
+      </a>
+
+      <nav class="header__nav" id="headerNav">
+        <ul class="header__menu">
+          <li><a href="index.html" class="header__link active">Inicio</a></li>
+          <li><a href="servicios.html" class="header__link">Servicios</a></li>
+          <li><a href="quienes-somos.html" class="header__link">Quiénes somos</a></li>
+        </ul>
+        <a href="https://wa.me/34612345678?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Glow%20Beauty%20Studio" class="btn btn--gold header__cta" target="_blank" rel="noopener noreferrer">
+          Reservar Cita
+        </a>
+      </nav>
+
+      <!-- Botón hamburguesa (móvil) -->
+      <button class="header__hamburger" id="hamburgerBtn" aria-label="Abrir menú" aria-expanded="false">
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== MENÚ MÓVIL FULL SCREEN ==================== -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu__header">
+      <a href="index.html" class="mobile-menu__logo">
+        <i class="fa-solid fa-spa"></i> Glow Beauty Studio
+      </a>
+      <button class="mobile-menu__close" id="mobileMenuClose" aria-label="Cerrar menú">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <nav class="mobile-menu__nav">
+      <ul>
+        <li><a href="index.html" class="mobile-menu__link">Inicio</a></li>
+        <li><a href="servicios.html" class="mobile-menu__link">Servicios</a></li>
+        <li><a href="quienes-somos.html" class="mobile-menu__link">Quiénes somos</a></li>
+      </ul>
+    </nav>
+
+    <a href="https://wa.me/34612345678?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Glow%20Beauty%20Studio"
+       class="btn btn--gold mobile-menu__cta"
+       target="_blank"
+       rel="noopener noreferrer">
+      Reservar YA
+    </a>
+
+    <div class="mobile-menu__info">
+      <p><i class="fa-solid fa-envelope"></i> info@glowbeautystudio.com</p>
+      <p><i class="fa-solid fa-phone"></i> +34 612 345 678</p>
+      <p><i class="fa-solid fa-location-dot"></i> C. Serrano, 45, Madrid</p>
+    </div>
+  </div>
+  <!-- Overlay para el menú móvil -->
+  <div class="mobile-menu__overlay" id="mobileMenuOverlay"></div>
+
+  <!-- ==================== CONTENIDO PRINCIPAL ==================== -->
+  <main>
+
+    <!-- ===== HERO PRINCIPAL ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__container container">
+        <div class="hero__content">
+          <span class="hero__badge reveal">✨ Centro de Estética Premium</span>
+          <h1 class="hero__title reveal">Realza tu<br>belleza natural</h1>
+          <p class="hero__subtitle reveal">Tratamientos profesionales de estética, uñas y belleza en un espacio diseñado para tu bienestar. Reserva tu cita hoy y descubre la experiencia Glow.</p>
+          <div class="hero__buttons reveal">
+            <a href="https://wa.me/34612345678?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Glow%20Beauty%20Studio" class="btn btn--gold btn--lg" target="_blank" rel="noopener noreferrer">
+              Reservar Cita <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="servicios.html" class="btn btn--outline btn--lg">
+              Ver Servicios <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+        <div class="hero__image reveal">
+          <div class="hero__image-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1560750588-73207b1ef5b8?w=600&h=750&fit=crop&crop=center"
+              alt="Mujer recibiendo tratamiento facial en Glow Beauty Studio"
+              loading="eager"
+              width="600"
+              height="750"
+            >
+            <div class="hero__image-badge">
+              <i class="fa-solid fa-star"></i>
+              <span>4.9 ★</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Decoración de fondo -->
+      <div class="hero__decoration hero__decoration--1"></div>
+      <div class="hero__decoration hero__decoration--2"></div>
+    </section>
+
+    <!-- ===== ESTADÍSTICAS ANIMADAS ===== -->
+    <section class="stats" id="stats">
+      <div class="stats__container container">
+        <div class="stats__grid">
+          <div class="stat-card reveal">
+            <span class="stat-card__number" data-target="700" data-suffix="+">0</span>
+            <span class="stat-card__label">Clientas satisfechas</span>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-card__number" data-target="6" data-suffix="">0</span>
+            <span class="stat-card__label">Años de experiencia</span>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-card__number" data-target="4.9" data-suffix="" data-decimal="true">0</span>
+            <span class="stat-card__label">Valoración media</span>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-card__number" data-target="250" data-suffix="+">0</span>
+            <span class="stat-card__label">Tratamientos realizados</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICIOS DESTACADOS ===== -->
+    <section class="featured-services" id="featuredServices">
+      <div class="featured-services__container container">
+        <div class="section-header reveal">
+          <span class="section-header__tag">Nuestros Servicios</span>
+          <h2 class="section-header__title">Tratamientos destacados</h2>
+          <p class="section-header__description">Descubre nuestros servicios más populares, diseñados para realzar tu belleza natural con productos de alta calidad.</p>
+        </div>
+
+        <div class="featured-services__grid">
+          <!-- Card 1: Uñas acrílicas -->
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i class="fa-solid fa-hand-sparkles"></i>
+            </div>
+            <h3 class="service-card__title">Uñas Acrílicas</h3>
+            <p class="service-card__description">Diseños personalizados con técnicas avanzadas de esculpido y decoración. Uñas resistentes, elegantes y con acabado impecable.</p>
+            <a href="servicios.html" class="service-card__link">Saber más <i class="fa-solid fa-chevron-right"></i></a>
+          </article>
+
+          <!-- Card 2: Diseño de cejas -->
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i class="fa-solid fa-eye"></i>
+            </div>
+            <h3 class="service-card__title">Diseño de Cejas</h3>
+            <p class="service-card__description">Diseño personalizado según tu tipo de rostro. Técnicas de depilación, laminado y tintado para una mirada perfecta.</p>
+            <a href="servicios.html" class="service-card__link">Saber más <i class="fa-solid fa-chevron-right"></i></a>
+          </article>
+
+          <!-- Card 3: Tratamientos faciales -->
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i class="fa-solid fa-face-smile-beam"></i>
+            </div>
+            <h3 class="service-card__title">Tratamientos Faciales</h3>
+            <p class="service-card__description">Limpiezas profundas, hidratación intensiva y tratamientos anti-edad con productos de alta cosmética profesional.</p>
+            <a href="servicios.html" class="service-card__link">Saber más <i class="fa-solid fa-chevron-right"></i></a>
+          </article>
+
+          <!-- Card 4: Pestañas lifting -->
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i class="fa-solid fa-feather"></i>
+            </div>
+            <h3 class="service-card__title">Pestañas Lifting</h3>
+            <p class="service-card__description">Rizado natural de larga duración que realza tu mirada sin necesidad de extensiones. Resultado natural y espectacular.</p>
+            <a href="servicios.html" class="service-card__link">Saber más <i class="fa-solid fa-chevron-right"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GALERÍA VISUAL ===== -->
+    <section class="gallery" id="gallery">
+      <div class="gallery__container container">
+        <div class="section-header reveal">
+          <span class="section-header__tag">Galería</span>
+          <h2 class="section-header__title">Nuestros trabajos</h2>
+          <p class="section-header__description">Resultados reales que hablan por sí solos. Cada detalle cuidado para que luzcas espectacular.</p>
+        </div>
+
+        <div class="gallery__grid reveal">
+          <div class="gallery__item gallery__item--tall">
+            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&h=500&fit=crop&crop=center" alt="Uñas decoradas con diseño elegante" loading="lazy" width="400" height="500">
+          </div>
+          <div class="gallery__item">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&h=300&fit=crop&crop=center" alt="Tratamiento facial con mascarilla" loading="lazy" width="400" height="300">
+          </div>
+          <div class="gallery__item">
+            <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=400&h=300&fit=crop&crop=center" alt="Sala de tratamientos Glow Beauty Studio" loading="lazy" width="400" height="300">
+          </div>
+          <div class="gallery__item">
+            <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?w=400&h=300&fit=crop&crop=center" alt="Manicura profesional" loading="lazy" width="400" height="300">
+          </div>
+          <div class="gallery__item">
+            <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=400&h=300&fit=crop&crop=center" alt="Pestañas lifting resultado" loading="lazy" width="400" height="300">
+          </div>
+          <div class="gallery__item gallery__item--wide">
+            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&h=350&fit=crop&crop=center" alt="Productos de estética profesional" loading="lazy" width="600" height="350">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RESEÑAS EN CARRUSEL ===== -->
+    <section class="testimonials" id="testimonials">
+      <div class="testimonials__container container">
+        <div class="section-header reveal">
+          <span class="section-header__tag">Reseñas</span>
+          <h2 class="section-header__title">Lo que dicen nuestras clientas</h2>
+          <p class="section-header__description">La satisfacción de nuestras clientas es nuestra mayor recompensa. Esto es lo que opinan sobre nosotros.</p>
+        </div>
+
+        <div class="testimonials__carousel-wrapper reveal">
+          <div class="testimonials__track" id="testimonialsTrack">
+            <!-- Las cards de reseñas se generan dinámicamente con JS -->
+          </div>
+
+          <!-- Botones de navegación del carrusel (escritorio) -->
+          <button class="testimonials__btn testimonials__btn--prev" id="testimonialPrev" aria-label="Reseña anterior">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button class="testimonials__btn testimonials__btn--next" id="testimonialNext" aria-label="Reseña siguiente">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+
+        <!-- Indicadores (dots) -->
+        <div class="testimonials__dots" id="testimonialsDots"></div>
+      </div>
+    </section>
+
+    <!-- ===== CTA FINAL ===== -->
+    <section class="cta-final" id="ctaFinal">
+      <div class="cta-final__container container reveal">
+        <div class="cta-final__content">
+          <h2 class="cta-final__title">Reserva tu momento de belleza hoy</h2>
+          <p class="cta-final__text">Déjanos mimarte con los mejores tratamientos de estética. Tu primera cita está a solo un mensaje de distancia.</p>
+          <a href="https://wa.me/34612345678?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Glow%20Beauty%20Studio" class="btn btn--gold btn--lg cta-final__btn" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-whatsapp"></i> Reservar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" id="footer">
+    <div class="footer__container container">
+      <div class="footer__grid">
+        <!-- Columna 1: Marca -->
+        <div class="footer__col footer__col--brand">
+          <h3 class="footer__logo">
+            <i class="fa-solid fa-spa"></i> Glow Beauty Studio
+          </h3>
+          <p class="footer__description">
+            Centro de estética y belleza premium donde combinamos técnicas profesionales, productos de alta calidad y un ambiente acogedor para realzar tu belleza natural.
+          </p>
+        </div>
+
+        <!-- Columna 2: Enlaces rápidos -->
+        <div class="footer__col">
+          <h4 class="footer__heading">Enlaces rápidos</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="quienes-somos.html">Quiénes somos</a></li>
+            <li><a href="https://wa.me/34612345678?text=Hola%2C%20quiero%20reservar%20una%20cita%20en%20Glow%20Beauty%20Studio" target="_blank" rel="noopener noreferrer">Reservar cita</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Contacto -->
+        <div class="footer__col">
+          <h4 class="footer__heading">Contacto</h4>
+          <ul class="footer__contact">
+            <li><i class="fa-solid fa-phone"></i> <a href="tel:+34612345678">+34 612 345 678</a></li>
+            <li><i class="fa-solid fa-envelope"></i> <a href="mailto:info@glowbeautystudio.com">info@glowbeautystudio.com</a></li>
+            <li><i class="fa-solid fa-clock"></i> Lun - Sáb: 10:00 - 20:00</li>
+          </ul>
+        </div>
+
+        <!-- Columna 4: Ubicación y redes -->
+        <div class="footer__col">
+          <h4 class="footer__heading">Ubicación</h4>
+          <div class="footer__map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.4927492123456!2d-3.6869226846038!3d40.42691497936425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd42289a4a8652c9%3A0x98278b95a9f95f52!2sCalle%20de%20Serrano%2C%2045%2C%20Salamanca%2C%2028001%20Madrid!5e0!3m2!1ses!2ses!4v1700000000000"
+              width="100%"
+              height="160"
+              style="border:0; border-radius: 8px;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Ubicación de Glow Beauty Studio"
+            ></iframe>
+          </div>
+          <div class="footer__social">
+            <a href="https://wa.me/34612345678" class="footer__social-link footer__social-link--whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="https://instagram.com" class="footer__social-link footer__social-link--instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://facebook.com" class="footer__social-link footer__social-link--facebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="currentYear"></span> Glow Beauty Studio. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <script src="js/global.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>
